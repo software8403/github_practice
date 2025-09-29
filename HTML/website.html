@@ -1,0 +1,883 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My WebSite</title>
+    <style>
+        * {
+            padding: 0px;
+            margin: 0px;
+            font-family: "Poppins", sans-serif;
+        }
+
+        .header {
+            background: #1EAAF1;
+            height: 40px;
+            color: white;
+            display: flex;
+            justify-content: center;
+            gap: 250px;
+            padding: 3px 0;
+            font-family: Arial, sans-serif;
+        }
+
+        .header-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 15px;
+        }
+
+        /* .map-icon {
+            background: purple;
+            background-image: url("Images/");
+            background-size: cover;
+            background-position: center;
+        }
+
+        .email-icon {
+            background: orange;
+            background-image: url("Images/email.jpg");
+            background-size: cover;
+            background-position: center;
+
+        }
+
+        .phone-icon {
+            background-image: url("Images/phone-call.png");
+            background-size: cover;
+            background-position: center;
+            
+        } */
+
+        .header2 {
+            width: 100%;
+            height: 100px;
+        }
+
+        .section4 {
+            background-color: rgb(242, 242, 247);
+            width: 50%;
+            height: 90px;
+            float: left;
+            margin: auto;
+
+
+        }
+
+        .section4 h1 {
+            padding-top: 30px;
+            margin-left: 150px;
+            font-weight: bold;
+            font-size: 25px;
+        }
+
+        .section5 {
+            background-color: rgb(245, 244, 245);
+            width: 50%;
+            height: 90px;
+            float: right;
+
+        }
+
+        .section5 a {
+            color: black;
+            text-decoration: none;
+            padding: 20px;
+            font-size: 15px;
+            line-height: 100px;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .main {
+            width: 100%;
+            height: 700px;
+            background-image: url("Images/kid_teacher.jpg");
+            background-size: 100% 700px;
+            text-align: center;
+        }
+
+        .text {
+            color: white;
+            font-size: 50px;
+            padding-top: 250px;
+            font-weight: bold;
+        }
+
+        .readmore {
+            background-color: rgb(240, 175, 44);
+            color: white;
+            height: 45px;
+            width: 100px;
+            border-radius: 50px;
+            font-size: 15px;
+            cursor: pointer;
+            border: none;
+        }
+
+        .section {
+            color: rgb(240, 235, 235);
+            width: 100%;
+            height: 200px;
+            font-family: Arial, Helvetica, sans-serif;
+            text-align: center;
+            text-size-adjust: 100%;
+            font-size: 15px;
+        }
+
+        .aside {
+            width: 25%;
+            height: 250px;
+            float: left;
+        }
+
+        .article {
+            width: 100px;
+            height: 100px;
+            border-radius: 100px;
+            margin-right: auto;
+            margin-left: auto;
+            margin-top: -50px;
+        }
+
+        .h3 {
+            font-size: 20px;
+            font-weight: bold;
+            margin-top: 35px;
+        }
+
+        .content {
+            width: 100%;
+            height: 440px;
+            float: left;
+        }
+
+        .left {
+            width: 65%;
+            height: 900px;
+            float: left;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .heading {
+            padding: 50px;
+            margin-left: 50px;
+            font-size: 20px;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .box {
+            width: 25%;
+            height: 100px;
+            float: left;
+            padding: 40px;
+            margin-left: 50px;
+            font-size: 15px;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .box .icon {
+            background-color: rgb(61, 213, 247);
+            width: 80px;
+            height: 80px;
+            border-radius: 100px;
+            float: left;
+
+        }
+
+        .box .safty {
+            width: 60%;
+            float: left;
+
+        }
+
+        .right {
+            width: 35%;
+            height: 900px;
+            float: right;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 20px;
+        }
+
+        .image {
+            width: 100%;
+            height: 500px;
+            float: left;
+            margin-top: 400px;
+            background-image: url("Images/Study_KT.jpg");
+            background-size: cover;
+            background-position: center;
+        }
+
+        .CT {
+            width: 100%;
+            height: 300px;
+            float: left;
+        }
+
+        .CT .text {
+            width: 50%;
+            height: 100px;
+            margin-top: 80px;
+            margin-left: auto;
+            margin-right: auto;
+            font-size: 20px;
+            text-align: center;
+            padding: 20px;
+            color: black;
+
+        }
+
+        .teachers {
+            display: flex;
+            justify-content: center;
+            gap: 50px;
+            flex-wrap: wrap;
+            padding: 50px;
+        }
+
+        .teacher-card {
+            width: 250px;
+            text-align: center;
+        }
+
+        .teacher-card img {
+            width: 100%;
+            margin-bottom: 15px;
+        }
+
+        .teacher-card h3 {
+            font-size: 20px;
+            font-weight: 600;
+            margin-bottom: 5px;
+        }
+
+        .teacher-card .role {
+            font-size: 14px;
+            font-weight: 500;
+            color: gray;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+        }
+
+        .teacher-card .desc {
+            font-size: 14px;
+            color: #555;
+            line-height: 1.5;
+        }
+
+        .OC {
+            width: 100%;
+            height: 300px;
+            float: left;
+        }
+
+        .OC .text {
+            width: 50%;
+            height: 100px;
+            margin-left: auto;
+            margin-right: auto;
+            font-size: 20px;
+            text-align: center;
+            padding-top: 700px;
+            color: black;
+        }
+
+        .courses {
+            width: 80%;
+            height: 700px;
+            margin-left: auto;
+            margin-right: auto;
+            margin-top: 100px;
+        }
+
+        .courses .box {
+            width: 40%;
+            height: 260px;
+            float: left;
+            margin: 5px;
+            margin-left: 35px;
+            margin-bottom: 50px;
+        }
+
+        .courses .box .asideImg {
+            width: 45%;
+            float: left;
+        }
+
+        .courses .box .asideImg img {
+            width: 100%;
+            height: 270px;
+        }
+
+        .courses .box .asideText {
+            width: 55%;
+            float: left;
+            height: 270px;
+            background-color: rgb(240, 240, 240);
+
+        }
+
+        .courses .box .asideText h2 {
+            padding: 20px;
+            color: #1EAAF1;
+        }
+
+        .courses .box .asideText p {
+            color: rgb(111, 106, 106);
+            margin-top: -5px;
+            padding-left: 20px;
+            padding-right: 20px;
+        }
+
+        .pencil {
+            width: 100%;
+            height: 500px;
+            float: left;
+            background-image: url("Images/pencil.jpg");
+            background-size: cover;
+            background-position: center;
+        }
+
+        .pencil h3 {
+            text-align: center;
+            padding-top: 160px;
+            font-size: 40px;
+            font-weight: bold;
+            font-family: 'Times New Roman', Times, serif;
+        }
+
+        .pencil p {
+            text-align: center;
+            padding-top: 20px;
+            font-size: 15px;
+            color: rgb(124, 125, 125);
+            font-family: 'Times New Roman', Times, serif;
+        }
+
+        .sectionp {
+            background-color: #1EAAF1;
+            padding: 20px;
+            text-align: center;
+            color: white;
+        }
+
+        .about {
+            width: 100%;
+            height: 200px;
+            float: left;
+        }
+
+        .about .heading {
+            text-align: center;
+            font-size: 30px;
+            font-weight: bold;
+            padding-top: 50px;
+            color: #1EAAF1;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .about .paragraph {
+            text-align: center;
+            font-size: 15px;
+            font-family: 'Times New Roman', Times, serif;
+            color: rgb(114, 114, 114);
+            margin-top: -20px;
+        }
+
+        .section9 {
+            width: 100%;
+            height: 200px;
+            float: left;
+        }
+
+        .section9 .pic img {
+            width: 100px;
+            height: 100px;
+            border-radius: 100px;
+            float: left;
+            margin-left: 500px;
+            margin-top: 50px;
+        }
+
+        .parent {
+            width: 25%;
+            height: 100px;
+            margin-top: 60px;
+            margin-left: 30px;
+            color: rgb(52, 50, 50);
+            float: left;
+        }
+
+        .container img {
+            width: 100%;
+            height: 500px;
+            background-color: bisque;
+            float: left;
+        }
+
+        .pricing {
+            width: 100%;
+            height: 200px;
+            float: left;
+        }
+
+        .pricing .heading {
+            text-align: center;
+            font-size: 30px;
+            font-weight: bold;
+            padding-top: 50px;
+            color: #1EAAF1;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .pricing .paragraph {
+            text-align: center;
+            font-size: 15px;
+            font-family: 'Times New Roman', Times, serif;
+            color: rgb(114, 114, 114);
+            margin-top: -20px;
+        }
+
+        .cards {
+            text-align: center;
+            width: 70%;
+            height: 70vh;
+            float: left;
+            margin-left: 300px;
+        }
+
+        .cards .box {
+            padding-top: 20px;
+            margin: 10px;
+            width: 15%;
+            height: 50vh;
+            float: left;
+            background-color: rgb(249, 249, 249);
+        }
+
+        .cards .box .p1 {
+            font-family: monospace;
+            font-size: 20px;
+            text-align: center;
+        }
+
+        .cards .box .p2 {
+            font-family: monospace;
+            font-size: 24px;
+            color: rgb(0, 183, 255);
+            text-align: center;
+            font-weight: 900;
+            margin-top: 15px;
+        }
+
+        .cards .box .p3 {
+            font-family: monospace;
+            font-size: 14px;
+            color: rgb(104, 104, 104);
+            text-align: center;
+        }
+
+        .cards .box img {
+            margin-top: 20px;
+            width: 100%;
+        }
+
+        .cards .box .p4 {
+            text-align: center;
+            color: rgb(99, 99, 99);
+            margin-top: 20px;
+        }
+
+        .cards .box .courseBtn {
+            text-decoration: none;
+            background-color: #1EAAF1;
+            color: white;
+            padding: 16px 24px;
+            display: inline-block;
+            border-radius: 100px;
+            margin: 5px;
+            margin-top: 20px;
+            font: 12px;
+        }
+
+        .blog {
+            width: 100%;
+            height: 200px;
+            float: left;
+        }
+
+        .blog .head {
+            text-align: center;
+            font-size: 30px;
+            font-weight: bold;
+            padding-top: 50px;
+            color: #1EAAF1;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .blog .para {
+            text-align: center;
+            font-size: 15px;
+            font-family: 'Times New Roman', Times, serif;
+            color: rgb(114, 114, 114);
+        }
+
+        .recentblog {
+            width: 70%;
+            height: 450px;
+            background-color: #1EAAF1;
+            float: left;
+            margin-left: 250px;
+        }
+
+        .recentblog .asideimage {
+            width: 30.8%;
+            height: 200px;
+            background-color: bisque;
+            float: left;
+            margin: 13px;
+            margin-top: 250px;
+        }
+        .recentblog .asideimage h4{
+            padding: 15px;
+        }
+        .recentblog .asideimage p{
+            padding: 15px;
+            margin-top: -20px;
+        }
+
+    </style>
+</head>
+
+<body>
+    <div class="header">
+        <div class="header-item">
+            <p> 198 West 21th Street, Suite 721 New York NY 10016</p>
+        </div>
+        <div class="header-item">
+            <p>youremail@email.com</p>
+        </div>
+        <div class="header-item">
+            <p>+1235 2355 98</p>
+        </div>
+    </div>
+    <div class="header2">
+        <div class="section4">
+            <h1>Kiddos</h1>
+        </div>
+        <div class="section5">
+            <a href="">Home</a>
+            <a href="">About</a>
+            <a href="">Teacher</a>
+            <a href="">Courses</a>
+            <a href="">Pricing</a>
+            <a href="">Blog</a>
+            <a href="">Contact</a>
+        </div>
+        <div class="main">
+            <h1 class="text">Kids Are The Best <br> Explorers In The World</h1><br>
+            <button class="readmore">Read More</button>
+        </div>
+        <div class="section">
+            <div class="aside" style="background-color: #1EAAF1;">
+                <div class="article">
+                    <img src="Images/teacher.png" alt="" style="width: 100%; height: 100px; border-radius: 100px; ">
+                </div>
+                <h3 class="h3">Certified Teachers</h3><br>
+                <p>Even the all-powerfull Pointing has no control <br> about the blind texts it is an almost <br>
+                    unorthographic
+                </p>
+            </div>
+            <div class="aside" style="background-color: rgb(61, 187, 22);">
+                <div class="article">
+                    <img src="Images/graduates.png" alt="" style="width: 100%; height: 100px; border-radius: 100px; ">
+                </div>
+                <h3 class="h3">Special Education</h3><br>
+                <p>Even the all-powerful Pointing has no control <br> about the blind texts it is an almost <br>
+                    unorthographic
+                </p>
+
+            </div>
+            <div class="aside" style="background-color: rgb(134, 29, 205);">
+                <div class="article">
+                    <img src="Images/book-stack.png" alt="" style="width: 100%; height: 100px; border-radius: 100px; ">
+                </div>
+                <h3 class="h3">Book & Library</h3><br>
+                <p>Even the all-powerfull Pointing has no control <br> about the blind texts it is an almost <br>
+                    unorthographic
+                </p>
+
+            </div>
+            <div class="aside" style="background-color: rgb(202, 60, 60);">
+                <div class="article">
+                    <img src="Images/certification.png" alt=""
+                        style="width: 100%; height: 100px; border-radius: 100px; ">
+                </div>
+                <h3 class="h3">Certification</h3><br>
+                <p>Even the all-powerfull Pointing has no control <br> about the blind texts it is an almost <br>
+                    unorthographic
+                </p>
+
+            </div>
+        </div>
+        <div class="content">
+            <div class="left">
+                <div class="heading">
+                    <h2>What We Offer</h2><br>
+                    <p>On her way she met a copy. The copy warned the Little Blind Text, that where it came from it
+                        would have been rewritten a thousand times and everything that was left from its origin would be
+                        the word.</p>
+                </div>
+
+                <div class="box">
+                    <div class="icon">
+
+                    </div>
+                    <div class="safty">
+                        <h3>Safety First</h3><br>
+                        <p>Far fay away, behind the word mountains, far from the countries Vokalia.</p>
+
+                    </div>
+
+                </div>
+                <div class="box">
+                    <div class="icon">
+
+                    </div>
+                    <h3>Regular Classes</h3><br>
+                    <p>Far fay away, behind the word mountains, far from the countries Vokalia.</p>
+                </div>
+                <div class="box">
+                    <div class="icon">
+
+                    </div>
+                    <h3>Certified Teachers</h3><br>
+                    <p>Far fay away, behind the word mountains, far from the countries Vokalia.</p>
+                </div>
+                <div class="box">
+                    <div class="icon">
+
+                    </div>
+                    <h3>Suffiecent Classrooms</h3><br>
+                    <p>Far fay away, behind the word mountains, far from the countries Vokalia.</p>
+                </div>
+                <div class="box">
+                    <div class="icon">
+
+                    </div>
+                    <h3>Creative Lessons</h3><br>
+                    <p>Far fay away, behind the word mountains, far from the countries Vokalia.</p>
+                </div>
+                <div class="box">
+                    <div class="icon">
+
+                    </div>
+                    <h3>Sports Facilities</h3><br>
+                    <p>Far fay away, behind the word mountains, far from the countries Vokalia.</p>
+                </div>
+            </div>
+            <div class="right">
+                <h2>Welcome to Kiddos Leaning School</h2> <br>
+                <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live
+                    the blind texts. Separated they live in Bookmarksgrove right at the coast of the Semantics, a large
+                    language ocean. A small river named Duden flows by their place and supplies it with the necessary
+                    regelialia. It is a paradisematic country, in which roasted parts of sentences fly into your mouth.
+                </p> <br>
+                <p>Even the all-powerful Pointing has no control about the blind texts it is an almost unorthographic
+                    life One day however a small line of blind text by the name of Lorem Ipsum decided to leave for the
+                    far World of Grammar.</p>
+                <div class="button">
+                    <button>Read More</button>
+                </div>
+            </div>
+        </div>
+        <div class="image">
+        </div>
+        <div class="CT">
+            <div class="text">
+                <h2>Certified Teachers</h2> <br>
+                <p>Separated they live in. A small river named Duden flows by their place and supplies it with the
+                    necessary regelialia. It is a paradisematic country</p>
+            </div>
+        </div>
+        <section class="teachers">
+            <div class="teacher-card">
+                <img src="images/t_1.jpg" alt="Bianca Wilson">
+                <h3>Bianca Wilson</h3>
+                <p class="role">Teacher</p>
+                <p class="desc">I am an ambitious workaholic, but apart from that, pretty simple person.</p>
+            </div>
+
+            <div class="teacher-card">
+                <img src="images/t_2.jpg" alt="Mitch Parker">
+                <h3>Mitch Parker</h3>
+                <p class="role">English Teacher</p>
+                <p class="desc">I am an ambitious workaholic, but apart from that, pretty simple person.</p>
+            </div>
+
+            <div class="teacher-card">
+                <img src="images/t_3.jpg" alt="Stella Smith">
+                <h3>Stella Smith</h3>
+                <p class="role">Art Teacher</p>
+                <p class="desc">I am an ambitious workaholic, but apart from that, pretty simple person.</p>
+            </div>
+
+            <div class="teacher-card">
+                <img src="images/t_4.jpg" alt="Monshe Henderson">
+                <h3>Monshe Henderson</h3>
+                <p class="role">Science Teacher</p>
+                <p class="desc">I am an ambitious workaholic, but apart from that, pretty simple person.</p>
+            </div>
+        </section>
+    </div>
+    <div class="OC">
+        <div class="text">
+            <h2>Our Courses</h2> <br>
+            <p>Separated they live in. A small river named Duden flows by their place and supplies it with the
+                necessary regelialia. It is a paradisematic country</p>
+        </div>
+        <div class="courses">
+            <div class="box">
+                <div class="asideImg">
+                    <img src="Images/kids_study.jpg" alt="">
+                </div>
+                <div class="asideText">
+                    <h2>Arts Lesson</h2><br>
+                    <p><span>Class time:</span>09:00am - 10:00am</p><br>
+                    <p>Separated they live in. A small river named Duden flows by their place and supplies it with the
+                        necessary regelialia. It is a paradisematic country</p>
+                </div>
+            </div>
+
+            <div class="box">
+                <div class="asideImg">
+                    <img src="Images/K_T.jpg" alt="">
+                </div>
+                <div class="asideText">
+                    <h2>Language Lesson</h2><br>
+                    <p><span>Class time:</span>09:00am - 10:00am</p><br>
+                    <p>Separated they live in. A small river named Duden flows by their place and supplies it with the
+                        necessary regelialia. It is a paradisematic country</p>
+                </div>
+            </div>
+
+            <div class="box">
+                <div class="asideImg">
+                    <img src="Images/kid_teacher_study.jpg" alt="">
+                </div>
+                <div class="asideText">
+                    <h2>Music Lesson</h2><br>
+                    <p><span>Class time:</span>09:00am - 10:00am</p><br>
+                    <p>Separated they live in. A small river named Duden flows by their place and supplies it with the
+                        necessary regelialia. It is a paradisematic country</p>
+                </div>
+            </div>
+
+            <div class="box">
+                <div class="asideImg">
+                    <img src="Images/KTS.jpg" alt="">
+                </div>
+                <div class="asideText">
+                    <h2>Sports Lesson</h2><br>
+                    <p><span>Class time:</span>09:00am - 10:00am</p><br>
+                    <p>Separated they live in. A small river named Duden flows by their place and supplies it with the
+                        necessary regelialia. It is a paradisematic country</p>
+                </div>
+            </div>
+        </div>
+        <div class="pencil">
+            <h3>20 Years of Experience</h3>
+            <p>Separated they live in. A small river named Duden flows by their place and supplies it with the <br>
+                necessary regelialia. It is a paradisematic country</p>
+        </div>
+        <div class="about">
+            <h1 class="heading">What Parents Says About Us</h1>
+            <p class="paragraph">Separated they live in. A small river named Duden flows by their place and supplies it
+                with the <br>
+                necessary regelialia. It is a paradisematic country</p>
+        </div>
+        <div class="section9">
+            <div class="pic">
+                <img src="Images/teacher.png" alt="" class="pic">
+            </div>
+            <div class="parent">
+                <p>Far far away, behind the word mountains,far <br> from the countries Vokalia and Consonantia,
+                    <br>there live the blind texts.</p><br>
+                <h5>Henry Dee</h5><br>
+                <h6 style="color: #1EAAF1;">Mother</h6>
+            </div>
+        </div>
+        <div class="container">
+            <img src="Images/s.jpg" alt="">
+        </div>
+        <div class="pricing">
+            <h1 class="heading">Our Pricing</h1>
+            <p class="paragraph">Separated they live in. A small river named Duden flows by their place and supplies it
+                with the <br>
+                necessary regelialia. It is a paradisematic country</p>
+        </div>
+        <div class="cards">
+            <div class="box">
+                <p class="p1">Basic</p>
+                <p class="p2">$24.50 <span class="p3">/ 5mos</span></p>
+                <img src="Images/kid_teacher.jpg" alt="">
+                <p class="p4">Far far away, behind the word mountains, far from the countries Vokalia and Consonantia,
+                    there live the blind texts.</p>
+                <a href="" class="courseBtn">Take A Course</a>
+            </div>
+            <div class="box">
+                <p class="p1">Basic</p>
+                <p class="p2">$24.50 <span class="p3">/ 5mos</span></p>
+                <img src="Images/s.jpg" alt="">
+                <p class="p4">Far far away, behind the word mountains, far from the countries Vokalia and Consonantia,
+                    there live the blind texts.</p>
+                <a href="" class="courseBtn">Take A Course</a>
+            </div>
+            <div class="box">
+                <p class="p1">Basic</p>
+                <p class="p2">$24.50 <span class="p3">/ 5mos</span></p>
+                <img src="Images/kts1.jpg" alt="">
+                <p class="p4">Far far away, behind the word mountains, far from the countries Vokalia and Consonantia,
+                    there live the blind texts. </p>
+                <a href="" class="courseBtn">Take A Course</a>
+            </div>
+            <div class="box">
+                <p class="p1">Basic</p>
+                <p class="p2">$24.50 <span class="p3">/ 5mos</span></p>
+                <img src="Images/images.jpg" alt="">
+                <p class="p4">Far far away, behind the word mountains, far from the countries Vokalia and Consonantia,
+                    there live the blind texts.</p>
+                <a href="" class="courseBtn">Take A Course</a>
+            </div>
+        </div>
+        <div class="blog">
+            <h1 class="head">Recent Blog</h1><br>
+            <p class="para">Separated they live in. A small river named Duden flows by their place and supplies it with
+                the <br>
+                necessary regelialia. It is a paradisematic country</p>
+        </div>
+        <div class="recentblog">
+            <div class="asideimage">
+                <h4>Skills To Develop Your Child Memory</h4><br>
+                <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live
+                    the blind texts.</p>
+            </div>
+            <div class="asideimage">
+                <h4>Skills To Develop Your Child Memory</h4><br>
+                <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live
+                    the blind texts.</p>
+            </div>
+            <div class="asideimage">
+                <h4>Skills To Develop Your Child Memory</h4><br>
+                <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live
+                    the blind texts.</p>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>

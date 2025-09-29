@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: burlywood;
+        }
+        h1{
+            text-align: center;
+        }
+        table{
+            background-color: black;
+            width: 100%;
+            height: 75vh;
+            
+        }
+        tr{
+            background-color: burlywood;
+            
+        }
+    </style>
+</head>
+
+<body>
+    <h1><b>KM Custom HTML Form Example Using AppleScript</b></h1>
+    <form action="">
+        <table>
+            <tr>
+                <td>
+                    <label for=""><b>Name</b></label>
+                </td>
+                <td>
+                    <input type="text">
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for=""><b>Email:</b></label>
+                </td>
+                <td>
+                    <input type="text">
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for=""  ><b>Password</b></label>
+                </td>
+                <td>
+                    <input type="password">
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for=""><b>Approval Required:</b><br>
+                        Click on the button or text to check/uncheck
+                    </label>
+                </td>
+                <td>
+                    <input type="checkbox">Do you approve?</input>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for=""><b>Pick Your Favorite</b><br>
+                        <p>Click on the button or text to select</p>
+                    </label>
+                </td>
+                <td>
+                    <label for="">Select Your Choice</label><br>
+                    <input type="radio" name="choice" id="A">Choice A</input><br>
+                    <input type="radio" name="choice" id="B">Choice B</input><br>
+                    <input type="radio" name="choice" id="C">Choice C</input><br>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for=""><b>Popup Menu:</b></label>
+                    
+                </td>
+                <td>
+                    <label for=""></label>
+                    <select name="">
+                        <option value="">Texas -- TX</option>
+                        <option value="">Texas -- TX</option>
+                        <option value="">Texas -- TX</option>
+                        <option value="">Texas -- TX</option>
+                        <option value="">Texas -- TX</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <label for=""><b>List</b></label><br>
+                    <ul>
+                        <p>Setup Options:</p>
+                        <li>number of rows to display</li>
+                        <li>Allow Multi-select</li>
+                    </ul>
+                </td>
+                <td>
+                    <label for=""></label>
+                    <select name="" size="4" multiple>
+                        <option value="">California -- CA</option>
+                        <option value="">Colorado -- CO</option>
+                        <option value="">Connecticut --CN</option>
+                        <option value="">Dalifornia -- DA</option>
+                        <option value="">Dolorado -- DO</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for=""><b>Field Ignored by KM</b></label>
+                </td>
+                <td>
+                    <input type="text">
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for=""><b>Text Area</b></label>
+                </td>
+                <td>
+                    <input type="text">
+                </td>
+            </tr>
+        </table><br>
+    </form>
+    <!-- <form action="">
+        <label for="">Enter Your Name</label><br>
+        <input type="text" placeholder="Enter Your Name"><br>
+        <label for="">Enter Your Email</label><br>
+        <input type="text" placeholder="Enter Your Email"><br>
+        <label for="">Enter Your Password</label><br>
+        <input type="password" ><br>
+        <label for="">Select Gender</label><br>
+        <input type="radio" name="Gender" id="Male">
+        <label for="">Male</label>
+        <input type="radio" name="Gender" id="Female">
+        <label for="">Female</label><br>
+        <input type="checkbox">
+        <label for="">Term and Conditions</label><br>
+        <label for="">Select Country</label>
+        <select name="" id="">
+            <option value="">Pakistan</option>
+            <option value="">China</option>
+            <option value="">UK</option>
+            <option value="">US</option>
+            <option value="">UAE</option>
+        </select><br>
+        <input type="submit" name="" id="">
+    </form> -->
+
+    <!-- <form action="" >
+        <label for="">Enter Your Name</label>
+        <input type="text" placeholder="Enter Your Name"><br><br>
+        <label for="">Enter Your Email</label>
+        <input type="text" placeholder="Enter Your Email"><br><br>
+        <label for="">Enter Your Password</label>
+        <input type="password" ><br><br>
+        <label for="">Phone</label>
+        <input type="text"><br><br>
+        <label for="">State</label>
+        <select name="" id="">
+            <option value="">-select-</option>
+            <option value="">Pakistan</option>
+            <option value="">China</option>
+            <option value="">UK</option>
+            <option value="">US</option>
+            <option value="">UAE</option>
+        </select><br><br>
+        <label for="">Zip</label>
+        <input type="text" name="" id=""><br><br>
+        <label for="">Quantity (1-5)</label>
+        <select name="" id="">
+            <option value="">---</option>
+            <option value="">1</option>
+            <option value="">2</option>
+            <option value="">3</option>
+            <option value="">4</option>
+            <option value="">5</option>
+        </select><br><br>
+        <label for="">
+            Select Size
+        </label><br>
+        <input type="radio" name="size" id="Small $2.00">
+        <label for="">Small $2.00</label><br>
+        <input type="radio" name="size" id="Medium $2.65">
+        <label for="">Medium $2.65</label><br>
+        <input type="radio" name="size" id="Large $2.99">
+        <label for="">Large $2.99</label><br><br>
+
+        <input type="submit">
+    </form> -->
+    
+</body>
+</html>

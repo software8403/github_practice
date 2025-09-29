@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        * {
+            padding: 0px;
+            margin: 0px;
+            box-sizing: border-box;
+        }
+
+        .A {
+            height: 300px;
+            float: left;
+            width: 25%;
+            background-color: orange;
+        }
+
+        .B {
+            height: 300px;
+
+            float: left;
+            width: 25%;
+            background-color: aqua;
+        }
+
+        .C {
+            height: 300px;
+
+            float: left;
+            width: 25%;
+            background-color: lightgreen;
+        }
+
+        .D {
+            height: 300px;
+            float: left;
+            width: 25%;
+            background-color: lightcoral;
+        }
+
+        @media screen and (max-width:1200px) {
+            body {
+                background-color: rgb(51, 255, 0);
+            }
+            .A, .B, .C , .D{
+                width: 25%;
+            }
+        }
+
+        @media screen and (max-width:800px) {
+            body {
+                background-color: orange;
+            }
+
+            .A, .B, .C , .D{
+                width: 50%;
+            }
+        }
+
+        @media screen and (max-width:500px) {
+            body {
+                background-color: aqua;
+            }
+
+            .A, .B, .C , .D{
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="A">
+        <h1>1. Lumora</h1>
+        <p>Meaning & Feel: From “lumen” (light) + “aura,” suggesting illumination, clarity, and a modern vibe.
+            Best For: Technology startups, smart-lighting or energy companies, creative design agencies.
+            Why It Works: Short, easy to pronounce in many languages, and evokes innovation and brightness.</p>
+    </div>
+    <div class="B">
+        <h1>2. GreenPulse</h1>
+        <p>
+
+            Meaning & Feel: Combines sustainability (“green”) with energy and momentum (“pulse”).
+            Best For: Renewable energy firms, eco-friendly consumer products, sustainable agriculture ventures.
+            Why It Works: Instantly conveys an environmental mission while sounding dynamic and forward-moving.</p>
+
+    </div>
+    <div class="C">
+        <h1>3. Atlas Verge</h1>
+        <p>
+
+            Meaning & Feel: “Atlas” represents strength and global reach; “Verge” signals being on the cutting edge.
+            Best For: Logistics companies, global consulting firms, fintech startups.
+            Why It Works: Suggests a worldwide scope and readiness to tackle big challenges.</p>
+    </div>
+    <div class="D">
+        <h1>4. NovaNest</h1>
+        <p>
+
+            Meaning & Feel: “Nova” (new star) + “Nest” (a place of growth or origin).
+            Best For: Incubators, real-estate developers, lifestyle brands, or creative coworking spaces.
+            Why It Works: Combines a sense of fresh opportunity with a welcoming, growth-oriented image.</p>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+            font-family: "Poppins", sans-serif;
+        }
+        body{
+            width: 100%;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(45deg, #0a0a0a, #174564);
+            flex-direction: column;
+        }
+        h1{
+            color: white;
+            font-size: 32px;
+            margin-bottom: 20px;
+        }
+        .calculator{
+            border: 1px solid #748dbd;
+            padding: 20px;
+            border-radius: 16px;
+            background: transparent;
+            box-shadow: 0px 3px 15px rgba(152, 216, 100, 0.5);
+            text-align: center;
+        }
+        .input{
+            width: 320px;
+            border: none;
+            padding: 24px;
+            background: transparent;
+            box-shadow: 0px 3px 15px rgba(84, 84, 84, 0.1);
+            font-size: 40px;
+            text-align: right;
+            cursor: pointer;
+            color: #ffffff;
+            margin-bottom: 15px;
+        }
+        .input::placeholder{
+            color: #f27676;
+        }
+        button{
+            border: none;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background: transparent;
+            color: #7af57a;
+            font-size: 20px;
+            box-shadow: 0px 3px 15px rgba(255, 255, 255, 0.2);
+            cursor: pointer;
+            margin: 5px;
+        }
+        .equalBtn{
+            background-color: rgba(247, 175, 41, 0.728);
+            color: white;
+        }
+        .Operator{
+            color: rgb(233, 231, 231);
+            background:  #0a0a0a, #174564;
+        }
+    </style>
+</head>
+<body>
+    <h1>Calculator</h1>
+    <div class="calculator">
+        <input type="text" placeholder="0" id="inputbox" class="input">
+        <div>
+            <button class="Operator">AC</button>
+            <button class="Operator">DEL</button>
+            <button class="Operator">%</button>
+            <button class="Operator">/</button>
+        </div>
+        <div>
+            <button>7</button>
+            <button>8</button>
+            <button>9</button>
+            <button class="Operator">*</button>
+        </div>
+        <div>
+            <button>4</button>
+            <button>5</button>
+            <button>6</button>
+            <button class="Operator">-</button>
+        </div>
+        <div>
+            <button>1</button>
+            <button>2</button>
+            <button>3</button>
+            <button class="Operator">+</button>
+        </div>
+        <div>
+            <button>00</button>
+            <button>0</button>
+            <button>.</button>
+            <button class="Operator equalBtn">=</button>
+        </div>
+    </div>
+
+    <script>
+        let input = document.getElementById("inputbox");
+        let buttons = document.querySelectorAll("button");
+
+        let string = "";
+        let arr = Array.from(buttons);
+        arr.forEach(button => {
+            button.addEventListener('click', (e) => {
+                if(e.target.innerHTML == '='){
+                    try {
+                        string = eval(string);
+                        input.value = string;
+                    } catch {
+                        input.value = "Error";
+                        string = "";
+                    }
+                }
+                else if(e.target.innerHTML == 'AC'){
+                    string = "";
+                    input.value = string;
+                }
+                else if(e.target.innerHTML == 'DEL'){
+                    string = string.substring(0, string.length - 1);
+                    input.value = string;
+                }
+                else{
+                    string += e.target.innerHTML;
+                    input.value = string;
+                }
+            })
+        })
+    </script>
+</body>
+</html>
